@@ -196,6 +196,11 @@ CSV (Import/Export)
 
 OOP Principles (Classes, Encapsulation, Exceptions)
 
-### 🧑‍💻 Author
+### 🧑‍💻 Author/Creators
 
 Developed by Group 15
+1. Hassana Is’haq Musa (Group leader)
+2. Akwada Emmanuel Chinedu
+3. Hassan Abdulkadir Ibrahim 
+4. Abdulhafiz Usman 
+5. Jacob Abraham
