@@ -176,7 +176,7 @@ class InventoryApp:
         name_entry.insert(0, product.name)
         name_entry.pack()
 
-        tk.Label(dialog, text="Quantity:").pack(pady=5)
+        tk.Label(dialog, text="Stock:").pack(pady=5)
         qty_entry = tk.Entry(dialog, width=30)
         qty_entry.insert(0, str(product.quantity))
         qty_entry.pack()
