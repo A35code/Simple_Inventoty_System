@@ -61,7 +61,7 @@ class InventoryApp:
 
         self.tree.heading('SKU', text='SKU')
         self.tree.heading('Name', text='Product Name')
-        self.tree.heading('Quantity', text='Quantity')
+        self.tree.heading('Quantity', text='Stock')
         self.tree.heading('Reorder Level', text='Reorder Level')
         self.tree.heading('Supplier', text='Supplier')
 
