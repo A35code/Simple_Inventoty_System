@@ -201,6 +201,5 @@ OOP Principles (Classes, Encapsulation, Exceptions)
 Developed by Group 15
 1. Hassana Is’haq Musa (Group leader)
 2. Akwada Emmanuel Chinedu
-3. Hassan Abdulkadir Ibrahim 
-4. Abdulhafiz Usman 
-5. Jacob Abraham
+
+
